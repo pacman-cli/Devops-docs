@@ -1,6 +1,6 @@
-# AWS Learning - Antigravity Method
+# AWS Learning
 
-Welcome to the **Antigravity Learning Method** guide for AWS.
+Welcome to the **Learning Method** guide for AWS.
 
 ## Philosophy
 1.  **Real-World Systems:** We start with the problem, not the feature.
