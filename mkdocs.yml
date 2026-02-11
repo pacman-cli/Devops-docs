@@ -71,3 +71,5 @@ nav:
     - Billing: Billing-Cost-Management-learning.md
   - AI & ML:
     - Bedrock: Amazon-Bedrock-learning.md
+  - Deployment & Analytics:
+    - Speed Insights: speed-insights-getting-started.md
